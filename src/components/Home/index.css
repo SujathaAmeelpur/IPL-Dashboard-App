@@ -1,0 +1,26 @@
+/* Write your CSS here */
+.app-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png');
+  background-size: cover;
+  height: 100vh;
+}
+.app-heading-container {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20px;
+}
+.app-heading {
+  font-size: 40px;
+  font-weight: 700;
+  font-family: 'Roboto';
+  color: #ffffff;
+}
+.logo-image {
+  height: 50px;
+  width: 50px;
+  margin-top: 30px;
+  margin-right: 10px;
+}

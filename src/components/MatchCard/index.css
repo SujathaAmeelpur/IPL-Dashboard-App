@@ -1,0 +1,17 @@
+/* Write your CSS here */
+.match-item {
+  display: flex;
+  flex-direction: column;
+}
+.competing-tean-logo {
+  height: 120px;
+  width: 150px;
+}
+.competing-team-name{
+  font-size: 25px;
+  font-family: "Roboto";
+}
+.result{
+  font-size: 20px;
+  font-family: "Roboto";
+}
